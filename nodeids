@@ -1,0 +1,4 @@
+[
+  "tests/test_metrics.py::test_memory_info",
+  "tests/test_metrics.py::test_read_cpu_times"
+]
